@@ -58,6 +58,15 @@ const IMG = {
     "/images/facebook/925808184_28493948533611626_7116264990117244785_n.png",
   therapy:
     "/images/facebook/935794254_2161529394468568_3363692402008156551_n.png",
+  massage: "/images/gallery/gallery-massage.jpg",
+  stones: "/images/gallery/gallery-stones.jpg",
+  bodyTreatment: "/images/gallery/gallery-treatment.jpg",
+  oilDetail: "/images/gallery/gallery-oil.jpg",
+  therapyDetail: "/images/gallery/gallery-therapy.jpg",
+  facialDetail: "/images/gallery/gallery-facial.jpg",
+  beds: "/images/gallery/gallery-beds.jpg",
+  room: "/images/gallery/gallery-room.jpg",
+  products: "/images/gallery/gallery-products.jpg",
   hero: "/images/Hero.webp",
 };
 
@@ -116,7 +125,7 @@ export const SERVICES: Service[] = [
       "60 min body massage plus a 30 min treatment",
       "Total treatment time: 1.5 hrs",
     ],
-    image: IMG.facial,
+    image: IMG.bodyTreatment,
     featured: true,
   },
   {
@@ -219,7 +228,7 @@ export const SERVICES: Service[] = [
       "60 min Beautifying Facial Treatment",
       "30 min Foot Massage",
     ],
-    image: IMG.oil,
+    image: IMG.stones,
   },
   {
     slug: "sasinan-aging-radiance-package",
@@ -236,7 +245,7 @@ export const SERVICES: Service[] = [
       "45 min Beautifying Facial",
       "15 min Heavenly Head Massage with coconut oil",
     ],
-    image: IMG.facial,
+    image: IMG.products,
   },
   {
     slug: "dermal-delight-package",
@@ -253,7 +262,7 @@ export const SERVICES: Service[] = [
       "15 min Heavenly Head Massage",
       "Recommended for dry skin",
     ],
-    image: IMG.facial,
+    image: IMG.facialDetail,
   },
   {
     slug: "sasinan-touch-of-heaven-package",
@@ -268,7 +277,7 @@ export const SERVICES: Service[] = [
       "90 min Warmed Melted Candle Oil Body Massage",
       "60 min Beautifying Facial & Heavenly Head Massage combination",
     ],
-    image: IMG.oil,
+    image: IMG.room,
   },
 
   // ─── TRADITIONAL THAI & OIL MASSAGES ──────────────────────────────────────
@@ -302,7 +311,7 @@ export const SERVICES: Service[] = [
       "Pressure adjusted to your preference",
       "Available from 30 min to 2 hrs",
     ],
-    image: IMG.oil,
+    image: IMG.oilDetail,
   },
   {
     slug: "aromatherapy-oil-massage",
@@ -318,7 +327,7 @@ export const SERVICES: Service[] = [
       "Relaxing full-body strokes",
       "Available from 30 min to 2 hrs",
     ],
-    image: IMG.oil,
+    image: IMG.massage,
     featured: true,
   },
   {
@@ -352,7 +361,7 @@ export const SERVICES: Service[] = [
       "Even attention to every area",
       "Available from 30 min to 2 hrs",
     ],
-    image: IMG.oil,
+    image: IMG.massage,
   },
   {
     slug: "relaxation-massage",
@@ -368,7 +377,7 @@ export const SERVICES: Service[] = [
       "Light-to-medium pressure",
       "Available from 30 min to 2 hrs",
     ],
-    image: IMG.oil,
+    image: IMG.beds,
   },
   {
     slug: "heavenly-head-massage",
@@ -384,7 +393,7 @@ export const SERVICES: Service[] = [
       "Soothing, rhythmic pressure",
       "Lovely add-on to any massage",
     ],
-    image: IMG.therapy,
+    image: IMG.facialDetail,
   },
   {
     slug: "traditional-thai-foot-massage",
@@ -447,7 +456,7 @@ export const SERVICES: Service[] = [
       "Long, relaxing full-body strokes",
       "Signature Sasinan ritual",
     ],
-    image: IMG.oil,
+    image: IMG.products,
   },
   {
     slug: "thai-herbal-compress-ball",
@@ -463,7 +472,7 @@ export const SERVICES: Service[] = [
       "Combines massage with warm herbal comfort",
       "Available for 75 min, 1.5 hrs or 2 hrs",
     ],
-    image: IMG.oil,
+    image: IMG.bodyTreatment,
   },
   {
     slug: "hot-stone-treatment",
@@ -484,7 +493,7 @@ export const SERVICES: Service[] = [
       "Deep, radiating warmth",
       "Available for 1 hr, 75 min, 1.5 hrs or 2 hrs",
     ],
-    image: IMG.oil,
+    image: IMG.stones,
     featured: true,
   },
   {
@@ -501,7 +510,7 @@ export const SERVICES: Service[] = [
       "Soothing head massage",
       "20 min or 30 min",
     ],
-    image: IMG.therapy,
+    image: IMG.room,
   },
 
   // ─── BODY & FACIAL CARE ───────────────────────────────────────────────────
@@ -519,7 +528,7 @@ export const SERVICES: Service[] = [
       "Finished with a nourishing body mask",
       "1 hr, 75 min or 1.5 hrs",
     ],
-    image: IMG.facial,
+    image: IMG.products,
   },
   {
     slug: "beautifying-facial",
@@ -559,7 +568,7 @@ export const SERVICES: Service[] = [
       "Deep tissue, trigger point therapy and assisted stretching (PNF & MET)",
       "Private Health Fund Rebates Available",
     ],
-    image: IMG.therapy,
+    image: IMG.therapyDetail,
     featured: true,
     healthFundEligible: true,
     note: "Private Health Fund Rebates Available (HICAPS) for eligible Remedial Therapy treatments.",
@@ -578,7 +587,7 @@ export const SERVICES: Service[] = [
       "Static cups or walking (dynamic) cupping with oil",
       "+$15 per 15 min",
     ],
-    image: IMG.therapy,
+    image: IMG.oil,
     note: "Add-on to a Remedial Therapy session. Temporary circular marks are superficial skin discolouration rather than bruises.",
   },
 ];

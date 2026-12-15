@@ -32,8 +32,8 @@ export function About() {
             </div>
             <div className="absolute -bottom-6 -right-3 hidden sm:block aspect-square w-40 rounded-2xl overflow-hidden shadow-2xl border-4 border-mahogany-dark">
               <Image
-                src="/images/facebook/788438723_1599292331794635_4325161768094017562_n.png"
-                alt="Warm oil back massage with a wooden candle and hot basalt stones"
+                src="/images/gallery/gallery-sign.jpg"
+                alt="Sasinan Thai Spa signage at the Sherwood entrance"
                 fill
                 sizes="160px"
                 className="object-cover"

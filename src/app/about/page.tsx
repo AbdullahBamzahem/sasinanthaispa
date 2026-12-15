@@ -36,7 +36,7 @@ export default function AboutPage() {
       <section className="relative pt-12 sm:pt-16 pb-14 sm:pb-20 bg-mahogany-dark text-ivory overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/welcome.jpg"
+            src="/images/front.jpg"
             alt=""
             fill
             priority

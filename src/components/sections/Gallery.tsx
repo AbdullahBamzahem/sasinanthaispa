@@ -4,34 +4,28 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const PHOTOS = [
   {
-    src: "/images/Hero.webp",
-    alt: "Warm linen towel, orchid flower, basalt stone and eucalyptus sprig",
-    className: "col-span-2 aspect-[16/9]",
+    src: "/images/gallery/gallery-beds.jpg",
+    alt: "Twin treatment beds dressed with towels and flowers at Sasinan Thai Spa",
   },
   {
-    src: "/images/facebook/788438723_1599292331794635_4325161768094017562_n.png",
-    alt: "Oil back massage with a wooden candle and hot basalt stones",
-    className: "aspect-[4/3]",
+    src: "/images/gallery/gallery-reception.jpg",
+    alt: "Warm lounge seating and chandeliers in the Sasinan Thai Spa reception",
   },
   {
-    src: "/images/facebook/925808184_28493948533611626_7116264990117244785_n.png",
-    alt: "Gentle facial care and massage",
-    className: "aspect-[4/3]",
+    src: "/images/gallery/gallery-room.jpg",
+    alt: "Candlelit Thai treatment room with carved wall panels and fresh flowers",
   },
   {
-    src: "/images/facebook/935794254_2161529394468568_3363692402008156551_n.png",
-    alt: "Therapist applying deep pressure to the neck, shoulders and upper back",
-    className: "aspect-[4/3]",
+    src: "/images/gallery/gallery-lounge.jpg",
+    alt: "Sasinan Thai Spa reception desk with orchids and soft gold lighting",
   },
   {
-    src: "/images/welcome.jpg",
-    alt: "The Sasinan Thai Spa team welcoming guests in traditional purple Thai attire",
-    className: "aspect-[4/3]",
+    src: "/images/gallery/gallery-facial.jpg",
+    alt: "Gentle facial massage with warm oil at Sasinan Thai Spa",
   },
   {
-    src: "/images/front.jpg",
-    alt: "Sasinan Thai Massage & Spa storefront at 4/675 Sherwood Rd",
-    className: "aspect-[4/3]",
+    src: "/images/gallery/gallery-products.jpg",
+    alt: "Spa oil, candle and herbal bowl prepared for a treatment",
   },
 ];
 
@@ -54,7 +48,7 @@ export function Gallery() {
           {PHOTOS.map((p) => (
             <div
               key={p.src}
-              className={`group relative overflow-hidden rounded-2xl shadow-md bg-white ${p.className}`}
+              className="group relative aspect-[4/3] overflow-hidden rounded-2xl shadow-md bg-white"
             >
               <Image
                 src={p.src}
